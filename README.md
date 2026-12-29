@@ -1,3 +1,4 @@
+
 # WildWake 0.0.1.3 — A Wilder World Awaits
 
 Survive the wilderness. Hunt for resources, gather the forest, build a place to call home, and stay alert—the wildlife is not just scenery anymore.
@@ -40,9 +41,15 @@ The WildWake launcher now uses a remote update manifest to keep the game current
 
 ## Download
 
-Download **WildWake 0.0.1.3** and extract the archive, or update through the WildWake launcher.
+To download the game:
 
+<img width="1920" height="1080" alt="tap here" src="https://github.com/user-attachments/assets/9d143acd-eac3-44ea-8af1-5684b39c6161" />
 
+then:
+
+<img width="1920" height="1080" alt="tap here(1)" src="https://github.com/user-attachments/assets/a6fa680c-ef11-4822-afe2-7044b3b105e1" />
+
+the download will start automaticly.Then you can extract the folder and survive :)
 
 **Current update version:** `0.0.1.3`
 
